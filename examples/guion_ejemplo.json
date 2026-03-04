@@ -1,0 +1,22 @@
+{
+  "title": "Automatización de generación de videos",
+  "resolution": "1280x720",
+  "fps": 30,
+  "scenes": [
+    {
+      "text": "Paso 1: define el guion",
+      "duration": 3,
+      "background": "#1d4ed8"
+    },
+    {
+      "text": "Paso 2: renderiza clips automáticamente",
+      "duration": 4,
+      "background": "#0f766e"
+    },
+    {
+      "text": "Paso 3: exporta el video final",
+      "duration": 3,
+      "background": "#7c3aed"
+    }
+  ]
+}
